@@ -1,0 +1,17 @@
+# .NET build output
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Unity generated files
+Gamix.Client/Library/
+Gamix.Client/Temp/
+Gamix.Client/Obj/
+Gamix.Client/Logs/
+Gamix.Client/UserSettings/
+
+# Local machine data and injected runtime tooling
+/HOME/
+/.github/modernize/.runtime/
